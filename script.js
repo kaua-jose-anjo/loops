@@ -1,11 +1,31 @@
 
-let num
-let multi
+let opcao;
+
 do {
-    num = Number(prompt(`Insira um numero`))
-} while (isNaN(num) || num < 1);
-for (let i = 1; i <= 10; i++){
-   multi = num*i
-    alert(`${num}X${i}=${multi}`)
-  }
-  
+    // Exibe o menu e captura a opção digitada
+    opcao = prompt(
+        "Escolha uma opção:\n" +
+        "1 - Inserir produto\n" +
+        "2 - Listar produtos\n" +
+        "3 - Sair"
+    );
+
+    // Verifica o que o usuário escolheu e exibe uma mensagem correspondente
+    switch (opcao) {
+        case "1":
+            alert("Você escolheu: Inserir produto");
+            break;
+        case "2":
+            alert("Você escolheu: Listar produtos");
+            break;
+        case "3":
+            alert("Sistema encerrado");
+            break;
+        default:
+            alert("Opção inválida! Tente novamente.");
+            break;
+    }
+
+// O loop continua rodando enquanto a opção for diferente de "3"
+} while (opcao !== "3");
+alert("Sistema encerrado")
