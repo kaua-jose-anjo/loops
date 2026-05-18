@@ -1,5 +1,8 @@
-let num = 1
+let mensagem = "";
 
-for (let i = 1; num = 10; i+1) {
-    num + i
+for (let i = 10; i >= 1; i--) {
+mensagem = mensagem + " " + i;
+
 }
+
+alert(mensagem);
